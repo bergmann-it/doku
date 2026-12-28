@@ -41,7 +41,7 @@ Der Raspberry bekommt vom Netzteil 5000 mA. Selbst braucht er maximal 2500 mA. B
 == Notfall Reboot
 
 Sollte der Homepi nicht mehr reagieren kann man die Stromversorgung über die vorgeschaltete Netzwerksteckdose trennen und neu verbinden.
-Dafür muss der Befehl `curl http://<ip>/switch/relay/turn_off -X POST` gefolgt von `curl http://<ip>/switch/relay/turn_on -X POST` auf z.B. dem Router ausgeführt werden.
+Dafür muss der Befehl `curl 'http://<ip>/button/powerplug01_-_powercycle/press' -X POST` auf z.B. dem Router ausgeführt werden.
 Die IP der Steckdose findet sich im vaultwarden unter "powerplug01".
 
 == Netzwerk
